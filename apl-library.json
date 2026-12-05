@@ -1,0 +1,20 @@
+{
+  "name": "graphql_query",
+  "package": "graphql_query",
+  "version": "1.0.0",
+  "title": "مكتبة graphql_query — مكتبة graphql_query للغة APL للغة APL",
+  "description": "مكتبة graphql_query للغة APL. كلمات عربية للغة APL تلف حزمة graphql_query.",
+  "entry": "graphql_query_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "graphql_query"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "graphql_query"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-graphql_query"
+}
